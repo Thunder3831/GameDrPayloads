@@ -24,16 +24,6 @@
       "source_direct": "http://95.38.160.44:8000/payloads/shadowmountplus.elf"
     },
     {
-      "name": "GameDr Payload Manager",
-      "fileName": "GameDrPayloadManager.elf",
-      "displayTitle": "GameDr Payload Manager",
-      "description": "GameDr custom payload manager",
-      "category": "Tools",
-      "version": "0.1.13-native",
-      "url": "http://95.38.160.44:8000/payloads/GameDrPayloadManager.elf",
-      "source_direct": "http://95.38.160.44:8000/payloads/GameDrPayloadManager.elf"
-    },
-    {
       "name": "Web File Manager",
       "fileName": "web-file-mgr-v1.15.elf",
       "displayTitle": "Web File Manager",
