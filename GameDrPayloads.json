@@ -9,7 +9,9 @@
       "displayTitle": "Kstuff",
       "description": "Game compatibility payload",
       "category": "System",
-      "version": "local",
+      "version": "1.06",
+      "size": 2094664,
+      "sha256": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "url": "http://95.38.160.44:8000/payloads/kstuff.elf",
       "source_direct": "http://95.38.160.44:8000/payloads/kstuff.elf"
     },
